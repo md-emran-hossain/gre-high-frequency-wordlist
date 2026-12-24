@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Whimsical (adj.), Whimsy (n.)
 #### Meaning:
 - Playful and unusual in a charming way.

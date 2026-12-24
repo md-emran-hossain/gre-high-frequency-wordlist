@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Deterrent (n.), Deterrent (adj.), Deter (v.)
 #### Meaning:
 - (n.) Something that makes people not want to do something, often from fear of the result.

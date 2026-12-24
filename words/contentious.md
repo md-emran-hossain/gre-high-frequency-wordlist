@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Contentious (adj.)
 #### Meaning:
 - Fond of arguing; quarrelsome.

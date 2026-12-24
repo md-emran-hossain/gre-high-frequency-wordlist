@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Obsequious (adj.)
 #### Meaning:
 - Too eager to please or obey important people; acting like a servant.

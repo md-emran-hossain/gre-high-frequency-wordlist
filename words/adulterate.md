@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Adulterate (v.), Adulterated (adj.)
 #### Meaning:
 - To make food, drink or medicine worse by adding a cheaper or bad substance.

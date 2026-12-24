@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Abscond (v.)
 #### Meaning:
 - To leave quickly and secretly to avoid being caught.

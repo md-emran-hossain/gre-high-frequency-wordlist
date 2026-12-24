@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Inured (adj.), Inure (v.)
 #### Meaning:
 - (adj.) Used to something unpleasant after long experience.

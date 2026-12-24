@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Commensurate (adj.)
 #### Meaning:
 - Matching something in size, amount or importance.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Wary (adj.), Warily (adv.)
 #### Meaning:
 - Careful because you think there may be danger.

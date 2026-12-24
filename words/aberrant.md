@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Aberrant (adj./n.)
 #### Meaning:
 - Differing from the norm.

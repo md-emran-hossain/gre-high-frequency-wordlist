@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Veracious (adj.), Veracity (n.)
 #### Meaning:
 - (adj.) Always telling the truth.

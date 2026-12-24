@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Daunt (v.)
 #### Meaning:
 - To make someone feel afraid or less confident about doing something difficult.

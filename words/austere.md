@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Austere (adj.), Austerity (n.)
 #### Meaning:
 - Strict, serious and unfriendly in manner.

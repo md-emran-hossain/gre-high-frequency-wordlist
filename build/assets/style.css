@@ -111,6 +111,16 @@ a:hover {
   padding: 0 calc(var(--rail-width) + 4px) 0 16px;
 }
 
+@media (min-width: 901px) {
+  .page-width {
+    padding: 0 16px;
+  }
+
+  .footer {
+    max-width: calc(var(--content-width) - 32px);
+  }
+}
+
 .top-bar {
   position: sticky;
   top: 0;
@@ -129,7 +139,25 @@ a:hover {
 @media (max-width: 900px) {
   .top-bar-content {
     padding-right: calc(var(--control-size) + 24px);
+    padding-left: calc(var(--control-size) + 24px);
   }
+}
+
+.logo {
+  width: 28px;
+  height: 28px;
+  background: var(--text);
+  -webkit-mask: var(--logo) center / contain no-repeat;
+  mask: var(--logo) center / contain no-repeat;
+}
+
+.header-logo {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  display: grid;
+  place-items: center;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .search-box {
@@ -161,6 +189,12 @@ a:hover {
 
 .icon-button:hover {
   color: var(--text);
+}
+
+.icon-button,
+.download-link,
+#settings-menu label {
+  -webkit-tap-highlight-color: transparent;
 }
 
 .icon-button svg {
@@ -236,16 +270,81 @@ a:hover {
   color: var(--muted);
 }
 
-.theme-button {
+.settings {
   position: fixed;
   top: 12px;
   right: 12px;
   z-index: 3;
+}
+
+#settings-menu {
+  position: absolute;
+  top: calc(var(--control-size) + 4px);
+  right: 0;
+  padding: 4px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+#settings-menu[hidden] {
+  display: none;
+}
+
+#settings-menu label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-height: var(--control-size);
+  padding: 0 8px;
+  cursor: pointer;
+}
+
+#settings-menu input {
+  width: 16px;
+  height: 16px;
+  margin: 0 2px;
+  accent-color: var(--link);
+}
+
+.header-logo,
+#settings-button {
   width: var(--control-size);
   height: var(--control-size);
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 50%;
+}
+
+#theme {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  min-height: var(--control-size);
+  padding: 0 8px;
+  color: var(--text);
+  font: inherit;
+}
+
+#theme,
+#settings-menu label {
+  border-radius: 4px;
+}
+
+#search-clear {
+  border-radius: 50%;
+}
+
+.header-logo:active,
+#settings-button:active,
+#search-clear:active,
+#theme:active,
+#settings-menu label:active,
+.download-link:active {
+  background: var(--border);
 }
 
 .theme-window {
@@ -260,7 +359,7 @@ a:hover {
   transform: translateX(calc(var(--theme-index, 0) * -20px));
 }
 
-.theme-button.animated .theme-track {
+#theme.animated .theme-track {
   transition: transform 0.25s ease;
 }
 
@@ -297,11 +396,15 @@ a:hover {
 
 .word {
   padding-bottom: 64px;
-  scroll-margin-top: 64px;
+  scroll-margin-top: 80px;
+}
+
+.high-frequency-only .word:not([data-high-frequency]) {
+  display: none;
 }
 
 .word li {
-  scroll-margin-top: 64px;
+  scroll-margin-top: 80px;
 }
 
 .unknown-words {
@@ -323,8 +426,8 @@ a:hover {
 
 .download-link {
   position: fixed;
-  left: 16px;
-  bottom: 16px;
+  left: 12px;
+  bottom: 12px;
   z-index: 2;
   display: flex;
   gap: 8px;
@@ -364,7 +467,7 @@ a:hover {
   stroke-linejoin: round;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
   .download-link {
     --download-height: 44px;
     --download-icon-size: 22px;
@@ -439,7 +542,7 @@ a:hover {
   }
 }
 
-@media (max-width: 900px) and (prefers-reduced-motion: reduce) {
+@media (max-width: 1100px) and (prefers-reduced-motion: reduce) {
   .download-link,
   .download-link svg,
   .download-text {
@@ -499,6 +602,33 @@ a:hover {
   align-items: center;
   justify-content: center;
   min-height: 0;
+}
+
+.rail-group[hidden] {
+  display: none;
+}
+
+#rail-preview {
+  position: fixed;
+  top: 0;
+  right: 80px;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  color: var(--link);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1;
+  pointer-events: none;
+}
+
+#rail-preview[hidden] {
+  display: none;
 }
 
 .rail-letter {

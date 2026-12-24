@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Resolve (v.), Resolve (n.)
 #### Meaning:
 - (v.) To decide firmly to do something.

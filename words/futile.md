@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Futile (adj.), Futility (n.)
 #### Meaning:
 - (adj.) Having no chance of success; pointless.

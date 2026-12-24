@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Solicitous (adj.)
 #### Meaning:
 - Caring about someone's comfort or health.

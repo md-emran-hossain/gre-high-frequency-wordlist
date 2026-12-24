@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Exacerbate (v.)
 #### Meaning:
 - To make something bad even worse.

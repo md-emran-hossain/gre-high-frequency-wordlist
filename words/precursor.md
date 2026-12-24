@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Precursor (n.)
 #### Meaning:
 - Something or someone that came before and led to a later one.

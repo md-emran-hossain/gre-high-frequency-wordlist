@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Iconoclastic (adj.), Iconoclast (n.)
 #### Meaning:
 - (adj.) Attacking ideas and traditions that most people respect.

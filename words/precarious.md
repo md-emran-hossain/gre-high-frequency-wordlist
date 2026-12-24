@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Precarious (adj.)
 #### Meaning:
 - Not safe or stable; likely to fall or fail.

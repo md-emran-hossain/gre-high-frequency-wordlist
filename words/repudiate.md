@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Repudiate (v.), Repudiation (n.)
 #### Meaning:
 - To reject something as untrue or unfair.

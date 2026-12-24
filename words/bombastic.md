@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Bombastic (adj.), Bombast (n.)
 #### Meaning:
 - Using big, important-sounding words that mean little.

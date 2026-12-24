@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Diatribe (n.)
 #### Meaning:
 - A long, angry speech or piece of writing against someone or something.

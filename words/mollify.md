@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Mollify (v.)
 #### Meaning:
 - To calm someone who is angry or upset.

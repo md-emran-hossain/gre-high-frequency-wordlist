@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Indigence (n.), Indigent (adj.)
 #### Meaning:
 - (n.) Extreme poverty; not having enough money for basic needs.

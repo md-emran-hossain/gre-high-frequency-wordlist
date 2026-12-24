@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Reprobate (n.), Reprobate (adj.), Reprobate (v.)
 #### Meaning:
 - (n.) A person with bad morals who feels no shame.

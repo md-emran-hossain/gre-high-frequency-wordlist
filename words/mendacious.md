@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Mendacious (adj.), Mendacity (n.)
 #### Meaning:
 - (adj.) Not telling the truth; lying or often lying.

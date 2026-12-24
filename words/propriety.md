@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Propriety (n.), Proprieties (n.)
 #### Meaning:
 - Correct, polite behavior that follows social rules.

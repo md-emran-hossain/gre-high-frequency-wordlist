@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Pungent (adj.)
 #### Meaning:
 - Having a strong, sharp smell or taste.

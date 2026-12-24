@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Magnanimity (n.), Magnanimous (adj.)
 #### Meaning:
 - (n.) Generous spirit, especially forgiving an enemy or a rival.

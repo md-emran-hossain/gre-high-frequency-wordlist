@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Ebullient (adj.)
 #### Meaning:
 - Full of energy, joy, and excitement that you can see.

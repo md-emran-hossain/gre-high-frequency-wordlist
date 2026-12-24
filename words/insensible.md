@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Insensible (adj.)
 #### Meaning:
 - Unconscious; not awake.

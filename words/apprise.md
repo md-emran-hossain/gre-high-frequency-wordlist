@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Apprise (v.)
 #### Meaning:
 - To give someone information; to tell or inform.

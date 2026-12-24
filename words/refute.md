@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Refute (v.), Refutation (n.)
 #### Meaning:
 - To prove that a statement or theory is wrong.

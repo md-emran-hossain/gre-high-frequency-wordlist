@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Inundate (v.)
 #### Meaning:
 - To flood; to cover with water.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Zealot (n.), Zealous (adj.), Zeal (n.)
 #### Meaning:
 - (n.) A person extremely devoted to a cause.

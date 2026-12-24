@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Supersede (v.)
 #### Meaning:
 - To take the place of something older.

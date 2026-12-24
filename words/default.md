@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Default (n.), Default (v.), Default (adj.)
 #### Meaning:
 - (n.) Failure to pay a debt on time.

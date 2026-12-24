@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Porous (adj.)
 #### Meaning:
 - Full of tiny holes that let air or liquid pass through.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Striated (adj.), Striation (n.), Striate (v.)
 #### Meaning:
 - (adj.) Marked with thin parallel lines or bands.

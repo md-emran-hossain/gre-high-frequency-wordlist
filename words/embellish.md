@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Embellish (v.)
 #### Meaning:
 - To make something look better by adding decoration.

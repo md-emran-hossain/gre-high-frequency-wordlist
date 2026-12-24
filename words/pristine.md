@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Pristine (adj.)
 #### Meaning:
 - Perfectly clean and like new.

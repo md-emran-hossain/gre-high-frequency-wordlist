@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Dupe (n.), Dupe (v.)
 #### Meaning:
 - (n.) A person who is tricked or used by others without knowing it.

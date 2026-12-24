@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Perfidious (adj.), Perfidy (n.)
 #### Meaning:
 - (adj.) Betraying trust; disloyal.

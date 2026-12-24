@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Itinerary (n.), Itinerary (adj.)
 #### Meaning:
 - (n.) A plan for a trip, listing places and times.

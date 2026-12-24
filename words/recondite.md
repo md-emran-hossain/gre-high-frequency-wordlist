@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Recondite (adj.)
 #### Meaning:
 - Hard to understand; known only by experts.

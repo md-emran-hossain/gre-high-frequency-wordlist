@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Amalgamate (v.), Amalgamation (n.)
 #### Meaning:
 - To join or mix two or more things into one.

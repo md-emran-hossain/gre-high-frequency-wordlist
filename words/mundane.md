@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Mundane (adj.)
 #### Meaning:
 - Ordinary, dull, and part of everyday life.

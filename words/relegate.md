@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Relegate (v.), Relegation (n.)
 #### Meaning:
 - To move someone or something to a lower, less important position.

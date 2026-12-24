@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Lethargic (adj.), Lethargy (n.)
 #### Meaning:
 - (adj.) Very sleepy, slow, and without energy.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Reproach (v.), Reproach (n.)
 #### Meaning:
 - (v.) To tell someone you are disappointed in what they did.

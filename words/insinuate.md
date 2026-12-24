@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Insinuate (v.), Insinuation (n.)
 #### Meaning:
 - (v.) To suggest something bad in an indirect way, without saying it openly.

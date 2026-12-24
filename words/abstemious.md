@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Abstemious (adj.)
 #### Meaning:
 - Careful not to eat or drink too much.

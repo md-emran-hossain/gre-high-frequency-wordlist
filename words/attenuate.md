@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Attenuate (v.), Attenuated (adj.)
 #### Meaning:
 - To make weaker or reduce in force.

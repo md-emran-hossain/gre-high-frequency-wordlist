@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Truculence (n.), Truculent (adj.)
 #### Meaning:
 - (n.) A readiness to argue or fight.

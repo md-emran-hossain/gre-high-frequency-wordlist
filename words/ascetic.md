@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Ascetic (adj./n.) Asceticism (n.)
 #### Meaning:
 - (adj.) Living very simply and avoiding pleasures, often for religious reasons.

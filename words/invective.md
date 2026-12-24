@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Invective (n.), Invective (adj.)
 #### Meaning:
 - (n.) Harsh, insulting words used to attack someone.

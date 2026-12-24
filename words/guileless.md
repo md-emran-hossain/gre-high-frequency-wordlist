@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Guileless (adj.)
 #### Meaning:
 - Honest and open; with no wish to trick anyone.

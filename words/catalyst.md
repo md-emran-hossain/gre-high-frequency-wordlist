@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Catalyst (n.)
 #### Meaning:
 - (chemistry) A substance that makes a chemical reaction faster without being used up.

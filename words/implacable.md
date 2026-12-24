@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Implacable (adj.)
 #### Meaning:
 - Not able to be calmed or made to forgive.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Alacrity (n.)
 #### Meaning:
 - Quick and happy readiness to do something.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Ambiguous (adj.), Ambiguity (n.)
 #### Meaning:
 - Having more than one possible meaning.

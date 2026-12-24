@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Morose (adj.)
 #### Meaning:
 - Sad, bad-tempered, and silent.

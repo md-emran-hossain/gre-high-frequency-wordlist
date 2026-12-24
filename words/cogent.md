@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Cogent (adj.)
 #### Meaning:
 - Clear, logical and convincing.

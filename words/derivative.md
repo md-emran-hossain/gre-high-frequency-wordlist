@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Derivative (adj.), Derivative (n.)
 #### Meaning:
 - (adj.) Copied from or based on something else; not original.

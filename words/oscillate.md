@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Oscillate (v.), Oscillation (n.)
 #### Meaning:
 - (v.) To swing back and forth regularly, like a pendulum.

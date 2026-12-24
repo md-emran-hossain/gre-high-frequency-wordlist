@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Inconsequential (adj.)
 #### Meaning:
 - Not important; of little value or effect.

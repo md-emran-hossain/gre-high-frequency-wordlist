@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Imperturbable (adj.)
 #### Meaning:
 - Always calm and not easily upset, even in a crisis.

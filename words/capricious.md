@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Capricious (adj.)
 #### Meaning:
 - Changing mood or mind suddenly, for no clear reason.

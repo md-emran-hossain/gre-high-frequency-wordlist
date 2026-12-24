@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Propensity (n.)
 #### Meaning:
 - A natural tendency to act in a certain way.

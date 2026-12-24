@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Impair (v.), Impaired (adj.)
 #### Meaning:
 - (v.) To make something weaker or worse.

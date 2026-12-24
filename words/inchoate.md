@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Inchoate (adj.)
 #### Meaning:
 - Just begun and not yet fully formed.

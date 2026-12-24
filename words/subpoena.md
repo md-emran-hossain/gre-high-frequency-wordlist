@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Subpoena (n.), Subpoena (v.)
 #### Meaning:
 - (n.) A legal order to come to court or hand over documents.

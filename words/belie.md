@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Belie (v.)
 #### Meaning:
 - To show that something is false or different from how it seems.

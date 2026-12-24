@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Neophyte (n.)
 #### Meaning:
 - A beginner; a person new to a skill or activity.

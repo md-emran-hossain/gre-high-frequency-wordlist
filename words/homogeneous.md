@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Homogeneous (adj.)
 #### Meaning:
 - Made of parts that are all the same kind.

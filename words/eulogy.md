@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Eulogy (n.)
 #### Meaning:
 - A speech praising someone who has died, given at a funeral.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Boorish (adj.), Boor (n.)
 #### Meaning:
 - Rude, with bad manners and no care for others.

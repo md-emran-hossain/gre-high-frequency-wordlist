@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Appease (v.), Appeasement (n.)
 #### Meaning:
 - To calm an angry person by giving them what they want.

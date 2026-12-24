@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Innocuous (adj.)
 #### Meaning:
 - Not harmful or dangerous.

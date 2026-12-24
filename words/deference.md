@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Deference (n.), Defer (v.)
 #### Meaning:
 - (n.) Polite respect for someone's opinion or position, shown by accepting what they want.

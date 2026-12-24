@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Diverge (v.)
 #### Meaning:
 - To split and go in different directions from one point.

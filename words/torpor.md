@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Torpor (n.)
 #### Meaning:
 - A state of being slow, tired and not active.

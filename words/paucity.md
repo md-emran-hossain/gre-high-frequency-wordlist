@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Paucity (n.)
 #### Meaning:
 - A very small amount; not enough of something.

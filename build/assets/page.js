@@ -1,39 +1,93 @@
-const themes = ["system", "light", "dark"];
+const themes = ["light", "dark"];
 const themeButton = document.getElementById("theme");
+const themeName = document.getElementById("theme-name");
+const settingsButton = document.getElementById("settings-button");
+const settingsMenu = document.getElementById("settings-menu");
+const highFrequencyCheckbox = document.getElementById("high-frequency-only");
 const searchInput = document.getElementById("search");
 const clearButton = document.getElementById("search-clear");
 const resultsList = document.getElementById("results");
 const wordSections = document.querySelectorAll("section.word");
 const rail = document.querySelector(".rail");
+const railPreview = document.getElementById("rail-preview");
+const maxResults = 50;
 
 const words = Array.from(wordSections, (section) => ({
+  section,
   slug: section.id,
-  name: section.querySelector("h3").textContent.split(" ")[0],
+  name: section.querySelector("h3").textContent.split(" (")[0],
   firstMeaning: section.querySelector("li").textContent.trim(),
-  text: section.textContent.toLowerCase(),
+  text: withoutAccents(section.textContent),
 }));
 
-function showTheme(theme) {
+let visibleSections = [];
+let visibleWords = [];
+
+const deviceDarkTheme = window.matchMedia("(prefers-color-scheme: dark)");
+
+function currentTheme() {
+  return document.documentElement.dataset.theme ?? (deviceDarkTheme.matches ? "dark" : "light");
+}
+
+function showTheme() {
+  const theme = currentTheme();
   themeButton.style.setProperty("--theme-index", themes.indexOf(theme));
-  themeButton.setAttribute("aria-label", `Theme: ${theme}. Click to change.`);
-  themeButton.title = `Theme: ${theme}`;
+  themeName.textContent = theme === "dark" ? "Dark mode" : "Light mode";
+  themeButton.title = `Switch to ${theme === "dark" ? "light" : "dark"} mode`;
 }
 
 themeButton.addEventListener("click", () => {
   themeButton.classList.add("animated");
-  const nextTheme = themes[(themes.indexOf(readSavedTheme()) + 1) % themes.length];
-  saveTheme(nextTheme);
-  applyTheme(nextTheme);
-  showTheme(nextTheme);
+  document.documentElement.dataset.theme = currentTheme() === "dark" ? "light" : "dark";
+  showTheme();
 });
 
-showTheme(readSavedTheme());
+deviceDarkTheme.addEventListener("change", () => {
+  delete document.documentElement.dataset.theme;
+  showTheme();
+});
+
+showTheme();
+
+function setSettingsOpen(isOpen) {
+  settingsMenu.hidden = !isOpen;
+  settingsButton.setAttribute("aria-expanded", isOpen);
+}
+
+settingsButton.addEventListener("click", () => setSettingsOpen(settingsMenu.hidden));
+
+document.addEventListener("click", (event) => {
+  if (!event.target.closest(".settings")) {
+    setSettingsOpen(false);
+  }
+});
+
+document.querySelector(".settings").addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    setSettingsOpen(false);
+    settingsButton.focus();
+  }
+});
+
+function withoutAccents(text) {
+  return text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+}
 
 function findWords(query) {
-  const nameStartsWith = words.filter((word) => word.name.toLowerCase().startsWith(query));
-  const nameContains = words.filter((word) => !nameStartsWith.includes(word) && word.name.toLowerCase().includes(query));
-  const textContains = words.filter((word) => !nameStartsWith.includes(word) && !nameContains.includes(word) && word.text.includes(query));
-  return [...nameStartsWith, ...nameContains, ...textContains];
+  const nameStartsWith = [];
+  const nameContains = [];
+  const textContains = [];
+  for (const word of visibleWords) {
+    const name = withoutAccents(word.name);
+    if (name.startsWith(query)) {
+      nameStartsWith.push(word);
+    } else if (name.includes(query)) {
+      nameContains.push(word);
+    } else if (word.text.includes(query)) {
+      textContains.push(word);
+    }
+  }
+  return [...nameStartsWith, ...nameContains, ...textContains].slice(0, maxResults);
 }
 
 function showResults(matches) {
@@ -83,7 +137,7 @@ function moveActiveResult(step) {
 }
 
 searchInput.addEventListener("input", () => {
-  const query = searchInput.value.trim().toLowerCase();
+  const query = withoutAccents(searchInput.value.trim());
   clearButton.hidden = searchInput.value === "";
   if (query === "") {
     setResultsOpen(false);
@@ -130,9 +184,16 @@ document.addEventListener("click", (event) => {
   }
 });
 
-const railGroups = Array.from(rail.querySelectorAll(".rail-group"));
-const railLetters = railGroups.map((group) => group.querySelector(".rail-letter"));
-const railLetterByInitial = new Map(railLetters.map((letter) => [letter.textContent, letter]));
+const allRailGroups = Array.from(rail.querySelectorAll(".rail-group"));
+const railLetterByInitial = new Map(
+  allRailGroups.map((group) => {
+    const letter = group.querySelector(".rail-letter");
+    return [letter.textContent, letter];
+  }),
+);
+let railGroups = [];
+let railLetters = [];
+let letterMotion = [];
 let zoomedCenters = null;
 const maxZoom = 2.4;
 const zoomReachInLetters = 3.5;
@@ -142,11 +203,31 @@ const springStiffness = 420;
 const springDamping = 26;
 const settleThreshold = 0.001;
 
-const letterMotion = railLetters.map(() => ({
-  zoom: { value: 1, velocity: 0, target: 1 },
-  shift: { value: 0, velocity: 0, target: 0 },
-  lift: { value: 0, velocity: 0, target: 0 },
-}));
+function showRailLettersFor(sections) {
+  const firstSlugByInitial = new Map();
+  for (const section of sections) {
+    const initial = section.id[0].toUpperCase();
+    if (!firstSlugByInitial.has(initial)) {
+      firstSlugByInitial.set(initial, section.id);
+    }
+  }
+  for (const group of allRailGroups) {
+    const letter = group.querySelector(".rail-letter");
+    const firstSlug = firstSlugByInitial.get(letter.textContent);
+    group.hidden = firstSlug === undefined;
+    if (firstSlug !== undefined) {
+      letter.href = `#${firstSlug}`;
+    }
+  }
+  railGroups = allRailGroups.filter((group) => !group.hidden);
+  railLetters = railGroups.map((group) => group.querySelector(".rail-letter"));
+  letterMotion = railLetters.map(() => ({
+    zoom: { value: 1, velocity: 0, target: 1 },
+    shift: { value: 0, velocity: 0, target: 0 },
+    lift: { value: 0, velocity: 0, target: 0 },
+  }));
+}
+
 let animationFrame = null;
 let lastFrameTime = 0;
 
@@ -262,16 +343,48 @@ function selectNearestLetter(pointerY) {
   location.hash = railLetters[nearest].getAttribute("href");
 }
 
+const previewLingerAfterTap = 300;
+const previewEdgeGap = 8;
 let touchSelectionHandled = false;
+let previewHideTimer;
 
-rail.addEventListener("pointerdown", (event) => aimRailLetters(event.clientY, liftFor(event)));
-rail.addEventListener("pointermove", (event) => aimRailLetters(event.clientY, liftFor(event)));
+function showRailPreview(pointerY) {
+  clearTimeout(previewHideTimer);
+  railPreview.textContent = railLetters[nearestLetterIndex(pointerY, zoomedCenters)].textContent;
+  railPreview.hidden = false;
+  const lowestTop = window.innerHeight - railPreview.offsetHeight - previewEdgeGap;
+  const top = Math.min(Math.max(pointerY - railPreview.offsetHeight / 2, previewEdgeGap), lowestTop);
+  railPreview.style.transform = `translateY(${top}px)`;
+}
+
+function hideRailPreview() {
+  clearTimeout(previewHideTimer);
+  railPreview.hidden = true;
+}
+
+function followPointer(event) {
+  aimRailLetters(event.clientY, liftFor(event));
+  if (event.pointerType !== "mouse") {
+    showRailPreview(event.clientY);
+  }
+}
+
+rail.addEventListener("pointerdown", followPointer);
+rail.addEventListener("pointermove", (event) => {
+  if (event.pointerType === "mouse" || event.buttons !== 0) {
+    followPointer(event);
+  }
+});
 rail.addEventListener("pointerleave", relaxRailLetters);
-rail.addEventListener("pointercancel", relaxRailLetters);
+rail.addEventListener("pointercancel", () => {
+  relaxRailLetters();
+  hideRailPreview();
+});
 rail.addEventListener("pointerup", (event) => {
   if (event.pointerType !== "mouse") {
     selectNearestLetter(event.clientY);
     relaxRailLetters();
+    previewHideTimer = setTimeout(hideRailPreview, previewLingerAfterTap);
     touchSelectionHandled = true;
     setTimeout(() => (touchSelectionHandled = false), 500);
   }
@@ -295,10 +408,14 @@ let activeInitial = null;
 let spyScheduled = false;
 
 function measureSections() {
-  sectionTops = Array.from(wordSections, (section) => section.offsetTop);
+  sectionTops = visibleSections.map((section) => section.offsetTop);
 }
 
 function findActiveIndex() {
+  const isAtPageEnd = window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1;
+  if (isAtPageEnd) {
+    return sectionTops.length - 1;
+  }
   const position = window.scrollY + spyOffset;
   let low = 0;
   let high = sectionTops.length - 1;
@@ -315,7 +432,7 @@ function findActiveIndex() {
 
 function updateScrollSpy() {
   spyScheduled = false;
-  const initial = wordSections[findActiveIndex()].id[0].toUpperCase();
+  const initial = visibleSections[findActiveIndex()].id[0].toUpperCase();
   if (initial === activeInitial) {
     return;
   }
@@ -340,7 +457,31 @@ window.addEventListener("load", () => {
   measureSections();
   updateScrollSpy();
 });
-measureSections();
+
+function applyFilter() {
+  const highFrequencyOnly = highFrequencyCheckbox.checked;
+  document.documentElement.classList.toggle("high-frequency-only", highFrequencyOnly);
+  visibleWords = words.filter(({ section }) => !highFrequencyOnly || "highFrequency" in section.dataset);
+  visibleSections = visibleWords.map((word) => word.section);
+  showRailLettersFor(visibleSections);
+  measureSections();
+}
+
+function firstVisibleFrom(section) {
+  return visibleSections.find((visible) => visible === section || section.compareDocumentPosition(visible) & Node.DOCUMENT_POSITION_FOLLOWING) ?? visibleSections.at(-1);
+}
+
+highFrequencyCheckbox.addEventListener("change", () => {
+  const wasAtTop = window.scrollY === 0;
+  const readingSection = visibleSections[findActiveIndex()];
+  applyFilter();
+  if (!wasAtTop) {
+    firstVisibleFrom(readingSection).scrollIntoView({ behavior: "instant" });
+  }
+  updateScrollSpy();
+});
+
+applyFilter();
 updateScrollSpy();
 
 const scrollbarHideDelay = 800;

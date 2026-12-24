@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Fervor (n.)
 #### Meaning:
 - Very strong, warm feeling, passion, or enthusiasm about a cause or belief.

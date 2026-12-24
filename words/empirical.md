@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Empirical (adj.)
 #### Meaning:
 - Based on what is seen, measured, or tested, not only on theory.

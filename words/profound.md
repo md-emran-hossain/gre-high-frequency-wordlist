@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Profound (adj.)
 #### Meaning:
 - Very deep in meaning or understanding.

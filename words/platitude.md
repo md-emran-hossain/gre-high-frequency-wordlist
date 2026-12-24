@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Platitude (n.)
 #### Meaning:
 - A remark used so often that it is boring and means little.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Enervate (v.), Enervating (adj.)
 #### Meaning:
 - (v.) To take away strength or energy; to make weak and tired.

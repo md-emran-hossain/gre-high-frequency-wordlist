@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Viable (adj.), Viability (n.)
 #### Meaning:
 - Able to work well in practice.

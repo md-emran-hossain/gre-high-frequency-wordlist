@@ -3,6 +3,7 @@ package main
 import (
 	"bytes"
 	_ "embed"
+	"encoding/base64"
 	"fmt"
 	"html/template"
 	"os"
@@ -31,16 +32,16 @@ var pageTemplate string
 //go:embed assets/style.css
 var stylesheet string
 
-//go:embed assets/theme.js
-var themeScript string
+//go:embed assets/letter.png
+var logo []byte
 
 //go:embed assets/page.js
 var pageScript string
 
 type wordSection struct {
-	Slug string
-	Name string
-	HTML template.HTML
+	Slug            string
+	IsHighFrequency bool
+	HTML            template.HTML
 }
 
 type letterGroup struct {
@@ -50,10 +51,10 @@ type letterGroup struct {
 
 type pageData struct {
 	Year          int
+	WordCount     int
 	RepositoryURL string
 	Letters       []letterGroup
 	Stylesheet    template.CSS
-	ThemeScript   template.JS
 	PageScript    template.JS
 }
 
@@ -71,16 +72,20 @@ func writeSite(words []Word, path string) error {
 	var output bytes.Buffer
 	err = page.Execute(&output, pageData{
 		Year:          time.Now().Year(),
+		WordCount:     len(words),
 		RepositoryURL: repositoryURL,
 		Letters:       groupByLetter(sections),
-		Stylesheet:    template.CSS(stylesheet),
-		ThemeScript:   template.JS(themeScript),
+		Stylesheet:    template.CSS(logoVariable() + stylesheet),
 		PageScript:    template.JS(pageScript),
 	})
 	if err != nil {
 		return err
 	}
 	return os.WriteFile(path, output.Bytes(), 0o644)
+}
+
+func logoVariable() string {
+	return fmt.Sprintf(":root { --logo: url(data:image/png;base64,%s); }\n", base64.StdEncoding.EncodeToString(logo))
 }
 
 func renderSections(words []Word) ([]wordSection, error) {
@@ -91,9 +96,9 @@ func renderSections(words []Word) ([]wordSection, error) {
 			return nil, fmt.Errorf("%s: %w", word.Slug, err)
 		}
 		sections = append(sections, wordSection{
-			Slug: word.Slug,
-			Name: strings.Fields(word.Title)[0],
-			HTML: template.HTML(linkUnknownWords(word.Slug, converted.String())),
+			Slug:            word.Slug,
+			IsHighFrequency: word.IsHighFrequency,
+			HTML:            template.HTML(linkUnknownWords(word.Slug, converted.String())),
 		})
 	}
 	return sections, nil

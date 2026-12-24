@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Elicit (v.)
 #### Meaning:
 - To get a reaction, answer, or information from someone.

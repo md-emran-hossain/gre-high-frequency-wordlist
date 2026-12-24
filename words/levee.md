@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Levee (n.), Levee (v.)
 #### Meaning:
 - (n.) A high wall of earth or stone built beside a river to stop floods.

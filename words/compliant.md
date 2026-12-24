@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Compliant (adj.), Compliance (n.)
 #### Meaning:
 - Willing to obey rules or orders.

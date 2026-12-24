@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Digression (n.), Digress (v.)
 #### Meaning:
 - A part of a talk or text that leaves the main subject.

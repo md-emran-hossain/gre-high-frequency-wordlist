@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Euphemism (n.)
 #### Meaning:
 - A soft, polite word used instead of a harsh or rude one.

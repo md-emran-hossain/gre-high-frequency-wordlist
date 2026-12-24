@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Immutable (adj.)
 #### Meaning:
 - Not able to be changed; staying the same forever.

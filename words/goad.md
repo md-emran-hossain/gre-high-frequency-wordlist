@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Goad (v.), Goad (n.)
 #### Meaning:
 - (v.) To push or annoy someone until they do something.

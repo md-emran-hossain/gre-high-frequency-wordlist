@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Aggregate (v./n./adj.)
 #### Meaning:
 - (v.) To gather things together into one group or total.

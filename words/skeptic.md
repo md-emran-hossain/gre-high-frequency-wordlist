@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Skeptic (n.), Skeptical (adj.), Skepticism (n.)
 #### Meaning:
 - (n.) A person who doubts claims and wants proof.

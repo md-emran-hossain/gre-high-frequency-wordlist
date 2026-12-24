@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Irascible (adj.)
 #### Meaning:
 - Easily made angry; bad-tempered.

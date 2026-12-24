@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Quiescent (adj.)
 #### Meaning:
 - Quiet and not active, usually for a time.

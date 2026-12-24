@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Emulate (v.)
 #### Meaning:
 - To copy someone you admire, trying to be as good as them.

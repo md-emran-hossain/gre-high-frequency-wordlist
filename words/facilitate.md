@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Facilitate (v.)
 #### Meaning:
 - To make something easier or help it happen.

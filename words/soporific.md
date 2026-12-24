@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Soporific (adj.), Soporific (n.)
 #### Meaning:
 - (adj.) Making you sleepy.

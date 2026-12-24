@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Sanction (n.), Sanction (v.)
 #### Meaning:
 - (v.) To give official approval.

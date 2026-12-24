@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Insularity (n.), Insular (adj.)
 #### Meaning:
 - (n.) Narrow thinking; lack of interest in other people's ideas or cultures.

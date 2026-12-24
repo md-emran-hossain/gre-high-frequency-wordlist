@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Craven (adj.), Craven (n.)
 #### Meaning:
 - (adj.) Cowardly; having no courage.

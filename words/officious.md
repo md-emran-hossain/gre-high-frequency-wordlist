@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Officious (adj.)
 #### Meaning:
 - Too eager to give orders or advice, in an annoying way.

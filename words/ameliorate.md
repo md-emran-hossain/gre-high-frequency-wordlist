@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Ameliorate (v.)
 #### Meaning:
 - To make a bad situation better; to improve it.

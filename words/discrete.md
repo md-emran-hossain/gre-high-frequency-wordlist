@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Discrete (adj.)
 #### Meaning:
 - Separate and distinct; not joined to other things.

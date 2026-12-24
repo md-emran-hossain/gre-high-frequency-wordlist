@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Loquacious (adj.), Loquacity (n.)
 #### Meaning:
 - (adj.) Talking a lot, often more than needed.

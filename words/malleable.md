@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Malleable (adj.)
 #### Meaning:
 - Of metal: able to be hammered or pressed into shape without breaking.

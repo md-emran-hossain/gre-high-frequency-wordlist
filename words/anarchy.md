@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Anarchy (n.), Anarchic (adj.)
 #### Meaning:
 - A situation with no government or rules.

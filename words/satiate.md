@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Satiate (v.), Satiated (adj.), Satiety (n.)
 #### Meaning:
 - To fully satisfy a need, especially hunger.

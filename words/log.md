@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Log (n.), Log (v.)
 #### Meaning:
 - (n.) A thick piece of a tree trunk or branch, cut or fallen.

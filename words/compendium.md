@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Compendium (n.)
 #### Meaning:
 - A short but complete collection of information on a subject.

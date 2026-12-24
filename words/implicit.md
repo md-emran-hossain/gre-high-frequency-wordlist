@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Implicit (adj.)
 #### Meaning:
 - Meant or understood without being said directly.

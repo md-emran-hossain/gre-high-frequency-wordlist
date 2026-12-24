@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Perfunctory (adj.)
 #### Meaning:
 - Done quickly and without care, just as a duty.

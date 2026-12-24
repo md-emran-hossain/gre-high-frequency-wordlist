@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Abate (v.), Abatement (n.)
 #### Meaning:
 - To lessen in force or intensity.

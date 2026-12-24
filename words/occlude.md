@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Occlude (v.), Occlusion (n.)
 #### Meaning:
 - (v.) To block or close an opening, such as a tube or blood vessel.

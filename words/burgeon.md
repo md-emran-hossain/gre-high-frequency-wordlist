@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Burgeon (v.)
 #### Meaning:
 - To grow or increase quickly.

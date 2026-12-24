@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Volatile (adj.), Volatile (n.)
 #### Meaning:
 - (adj.) Changing quickly and often; unstable.

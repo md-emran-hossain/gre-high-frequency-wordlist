@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Flout (v.)
 #### Meaning:
 - To openly refuse to obey a rule or law.

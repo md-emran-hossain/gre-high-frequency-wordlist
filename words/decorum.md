@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Decorum (n.)
 #### Meaning:
 - Polite and proper behavior that fits a serious or formal situation.

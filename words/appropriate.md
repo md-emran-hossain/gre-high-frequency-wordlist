@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Appropriate (v./adj.), Appropriation (n.)
 #### Meaning:
 - (v.) To take something for your own use, often without permission.

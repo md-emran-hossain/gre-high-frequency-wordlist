@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Pedantic (adj.), Pedant (n.)
 #### Meaning:
 - (adj.) Too worried about small rules or details, or showing off knowledge.

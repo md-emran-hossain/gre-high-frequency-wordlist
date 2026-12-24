@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Erudite (adj.)
 #### Meaning:
 - Showing deep knowledge gained from much study.

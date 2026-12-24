@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Salubrious (adj.)
 #### Meaning:
 - Good for your health.

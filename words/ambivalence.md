@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Ambivalence (n.), Ambivalent (adj.)
 #### Meaning:
 - Having two opposite feelings about something at the same time.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Extrapolation (n.), Extrapolate (v.)
 #### Meaning:
 - (n.) A guess about the unknown made by continuing a known pattern.

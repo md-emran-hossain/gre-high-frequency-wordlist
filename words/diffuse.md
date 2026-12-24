@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Diffuse (adj.), Diffuse (v.)
 #### Meaning:
 - (adj.) Spread out over a wide area, not in one place.

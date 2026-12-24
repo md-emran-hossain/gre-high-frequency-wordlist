@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Conundrum (n.)
 #### Meaning:
 - A confusing problem that is hard to solve.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Tacit (adj.)
 #### Meaning:
 - Understood or meant without being said.

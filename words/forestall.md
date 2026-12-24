@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Forestall (v.)
 #### Meaning:
 - To stop something from happening by acting before it does.

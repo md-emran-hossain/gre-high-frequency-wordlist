@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Problematic (adj.)
 #### Meaning:
 - Causing problems; difficult to deal with.

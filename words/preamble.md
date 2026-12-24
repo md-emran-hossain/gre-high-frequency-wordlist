@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Preamble (n.), Preamble (v.)
 #### Meaning:
 - (n.) An introduction at the start of a speech, law, or document.

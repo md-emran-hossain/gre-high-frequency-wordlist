@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Insipid (adj.)
 #### Meaning:
 - Without flavor; tasteless.

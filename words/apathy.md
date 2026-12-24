@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Apathy (n.), Apathetic (adj.)
 #### Meaning:
 - Not caring or being interested; lack of feeling or energy.

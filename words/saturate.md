@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Saturate (v.), Saturated (adj.), Saturation (n.)
 #### Meaning:
 - To soak something completely with liquid.

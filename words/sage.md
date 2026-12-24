@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Sage (n.), Sage (adj.)
 #### Meaning:
 - (n.) A very wise person, often old and respected.

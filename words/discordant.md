@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Discordant (adj.), Discord (n.)
 #### Meaning:
 - (adj.) Not agreeing; not fitting together.

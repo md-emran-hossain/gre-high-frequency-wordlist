@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Proscribe (v.), Proscription (n.)
 #### Meaning:
 - To forbid by law or rule.

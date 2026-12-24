@@ -1,16 +1,16 @@
 # GRE High-Frequency Wordlist
 
-The 333 high-frequency GRE words, each with every part of speech, clear meanings, and examples. Built to read on a phone.
+More than 3,400 GRE words, each with its part of speech, clear meanings, and examples. The high-frequency words can be shown on their own. Built to read on a phone.
 
-- Website: one static page, minimal-style, with search, a dark theme, and a PDF download.
-- PDF: one word per page, large text.
+- Website: one static page, minimal-style, with search, a high-frequency filter, a dark theme, and a PDF download.
+- PDF: every word, one per page, large text. The high-frequency words come first under a "Hot Prospects" header, the rest under "Others".
 - Free and open. Copy it, fork it, make your own list.
 
 ## Requirements
 Go. The first `go run ./build` downloads two small packages once into Go's shared cache (not into this folder): `go-pdf/fpdf` draws the PDF and `goldmark` turns Markdown into HTML. `go.mod` and `go.sum` pin their versions. There is no `node_modules` folder.
 
 ## How it works
-Every word is one Markdown file in [words/](words), like [abate.md](words/abate.md). One Go program turns all of them into the PDF and the website.
+Every word is one Markdown file in [words/](words), like [abate.md](words/abate.md). The high-frequency ones have a hidden `<!-- high-frequency -->` comment on the first line. One Go program turns them into the PDF and the website.
 
 ```
 go run ./build
@@ -25,4 +25,4 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) and [RULES.md](RULES.md).
 - Code: [MIT](LICENSE)
 - Word content: [CC BY-SA 4.0](LICENSE-CONTENT). Parts of the wording follow [Wiktionary](https://en.wiktionary.org), which is CC BY-SA.
 
-The word list itself comes from a Barron's GRE high-frequency list. This project is not affiliated with Barron's.
+The words come from a Barron's GRE high-frequency list and the Barron's SAT I basic word list, with some common GRE words added by hand. This project is not affiliated with Barron's.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Fatuous (adj.)
 #### Meaning:
 - Silly and pointless, often while feeling pleased with yourself.

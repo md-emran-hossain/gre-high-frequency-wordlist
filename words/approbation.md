@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Approbation (n.)
 #### Meaning:
 - Official or formal approval.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Incorporate (v.), Incorporated (adj.)
 #### Meaning:
 - (v.) To include something as a part of a larger whole.

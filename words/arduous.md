@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Arduous (adj.)
 #### Meaning:
 - Needing a lot of effort; very difficult and tiring.

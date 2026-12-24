@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Laconic (adj.)
 #### Meaning:
 - Using very few words; short and to the point.

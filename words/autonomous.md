@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Autonomous (adj.), Autonomy (n.)
 #### Meaning:
 - Governing itself; free from outside control.

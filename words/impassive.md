@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Impassive (adj.)
 #### Meaning:
 - Showing no feeling or emotion.

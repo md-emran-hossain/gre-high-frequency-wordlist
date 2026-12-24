@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Gregarious (adj.)
 #### Meaning:
 - Liking to be with other people; friendly and sociable.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Substantiate (v.), Substantiation (n.)
 #### Meaning:
 - To prove something is true with evidence.

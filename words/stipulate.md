@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Stipulate (v.), Stipulation (n.)
 #### Meaning:
 - To state clearly as a condition.

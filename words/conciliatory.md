@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Conciliatory (adj.), Conciliate (v.)
 #### Meaning:
 - Intended to end anger and bring peace.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Welter (n.), Welter (v.)
 #### Meaning:
 - (n.) A confused mass of many things.

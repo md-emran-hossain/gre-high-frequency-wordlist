@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Buttress (v./n.)
 #### Meaning:
 - To support or strengthen something, such as an idea.

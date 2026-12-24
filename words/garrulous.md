@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Garrulous (adj.)
 #### Meaning:
 - Talking too much, especially about small, unimportant things.

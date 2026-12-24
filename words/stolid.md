@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Stolid (adj.)
 #### Meaning:
 - Calm and showing little emotion; not easily excited.

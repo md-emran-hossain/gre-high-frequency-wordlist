@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Tractable (adj.)
 #### Meaning:
 - Easy to control; obedient.

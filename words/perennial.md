@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Perennial (adj.), Perennial (n.)
 #### Meaning:
 - (adj.) Lasting a very long time, or returning again and again.

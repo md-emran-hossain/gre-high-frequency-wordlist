@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Antipathy (n.)
 #### Meaning:
 - A strong feeling of dislike toward someone or something.

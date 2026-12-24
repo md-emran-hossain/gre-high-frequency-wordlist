@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Paragon (n.), Paragon (v.)
 #### Meaning:
 - (n.) A perfect example of a good quality; a model.

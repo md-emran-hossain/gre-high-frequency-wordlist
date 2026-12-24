@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Inadvertently (adv.), Inadvertent (adj.)
 #### Meaning:
 - (adv.) Without meaning to; by accident or oversight.
