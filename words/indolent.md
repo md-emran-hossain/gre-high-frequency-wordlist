@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Indolent (adj.), Indolence (n.)
 #### Meaning:
 - Lazy; liking to avoid work.

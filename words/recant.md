@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Recant (v.), Recantation (n.)
 #### Meaning:
 - To say publicly that something you said or believed was wrong.

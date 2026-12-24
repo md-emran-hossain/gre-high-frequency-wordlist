@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Abeyance (n.)
 #### Meaning:
 - A temporary stop; action that is put on hold.

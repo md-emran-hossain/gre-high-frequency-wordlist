@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Presumptuous (adj.)
 #### Meaning:
 - Too bold; acting as if you have a right that you do not have.

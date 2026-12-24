@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Impermeable (adj.)
 #### Meaning:
 - Not letting liquid or gas pass through.

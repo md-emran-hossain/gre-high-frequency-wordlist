@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Discredit (v.), Discredit (n.)
 #### Meaning:
 - (v.) To make people stop trusting or respecting someone.

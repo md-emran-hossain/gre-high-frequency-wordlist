@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Dissolution (n.)
 #### Meaning:
 - The formal ending of a group, marriage, or agreement.

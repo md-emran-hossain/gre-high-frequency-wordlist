@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Qualified (adj.), Qualify (v.)
 #### Meaning:
 - (adj.) Having the training or skills needed for a job.

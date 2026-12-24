@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Indeterminate (adj.)
 #### Meaning:
 - Not clearly known or decided.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Idolatry (n.)
 #### Meaning:
 - Worship of statues or images as gods.

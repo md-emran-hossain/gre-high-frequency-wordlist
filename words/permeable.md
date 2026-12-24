@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Permeable (adj.), Permeate (v.)
 #### Meaning:
 - (adj.) Letting liquid or gas pass through.

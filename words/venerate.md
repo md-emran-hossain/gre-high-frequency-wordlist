@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Venerate (v.), Veneration (n.), Venerable (adj.)
 #### Meaning:
 - (v.) To feel and show deep respect for someone or something.

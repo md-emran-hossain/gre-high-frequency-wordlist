@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Flag (n.), Flag (v.)
 #### Meaning:
 - (n.) A piece of cloth with colors or a design, used as a sign of a country or group.

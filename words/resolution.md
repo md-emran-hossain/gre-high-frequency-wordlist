@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Resolution (n.)
 #### Meaning:
 - A firm decision to do or not do something.

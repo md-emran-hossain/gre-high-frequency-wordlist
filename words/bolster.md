@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Bolster (v./n.)
 #### Meaning:
 - To make something stronger or give it more support.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Lucid (adj.)
 #### Meaning:
 - Clear and easy to understand.

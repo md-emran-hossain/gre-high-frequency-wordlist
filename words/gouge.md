@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Gouge (v.), Gouge (n.)
 #### Meaning:
 - (v.) To cut or dig out something roughly, making a hole or groove<sup>1</sup>.

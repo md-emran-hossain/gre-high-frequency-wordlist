@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Assuage (v.)
 #### Meaning:
 - To make pain, worry or anger less strong.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Harangue (n.), Harangue (v.)
 #### Meaning:
 - (n.) A long, loud, angry speech that scolds or tries to persuade.

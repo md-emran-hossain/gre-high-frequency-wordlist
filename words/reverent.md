@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Reverent (adj.), Reverence (n.), Revere (v.)
 #### Meaning:
 - (adj.) Showing deep respect, often for something holy.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Precipitate (v.), Precipitate (adj.), Precipitate (n.), Precipitation (n.)
 #### Meaning:
 - (v.) To make something happen suddenly or sooner than expected.

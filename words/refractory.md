@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Refractory (adj.), Refractory (n.)
 #### Meaning:
 - (adj.) Stubborn and hard to control.

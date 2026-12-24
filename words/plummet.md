@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Plummet (v.), Plummet (n.)
 #### Meaning:
 - (v.) To fall very fast and far.

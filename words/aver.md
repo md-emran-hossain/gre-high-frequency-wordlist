@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Aver (v.)
 #### Meaning:
 - To say firmly that something is true.

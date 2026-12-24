@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Chicanery (n.)
 #### Meaning:
 - The use of tricks and clever lies to cheat people.

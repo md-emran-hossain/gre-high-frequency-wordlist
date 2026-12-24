@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Aesthetic (adj./n.)
 #### Meaning:
 - Connected with beauty and art.

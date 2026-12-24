@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Phlegmatic (adj.)
 #### Meaning:
 - Calm and not easily excited or upset.

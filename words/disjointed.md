@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Disjointed (adj.), Disjoint (v.)
 #### Meaning:
 - (adj.) Not connected in a clear order; hard to follow.

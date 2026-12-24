@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Coagulate (v.)
 #### Meaning:
 - To change from liquid to a thick, half-solid state, as blood does.

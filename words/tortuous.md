@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Tortuous (adj.)
 #### Meaning:
 - Full of twists and turns.

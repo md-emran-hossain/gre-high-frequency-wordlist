@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Verbose (adj.), Verbosity (n.)
 #### Meaning:
 - Using more words than needed.

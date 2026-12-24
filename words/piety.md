@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Piety (n.)
 #### Meaning:
 - Deep respect for God and religion.

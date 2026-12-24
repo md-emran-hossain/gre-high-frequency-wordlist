@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Prodigal (adj.), Prodigal (n.)
 #### Meaning:
 - (adj.) Spending money in a careless, wasteful way.

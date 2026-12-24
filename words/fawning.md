@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Fawning (adj.), Fawn (v.)
 #### Meaning:
 - (adj.) Trying to win favor with too much praise and flattery<sup>1</sup>.

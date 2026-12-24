@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Incongruity (n.), Incongruous (adj.)
 #### Meaning:
 - (n.) Something that does not fit or match its surroundings.

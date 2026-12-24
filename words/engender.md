@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Engender (v.)
 #### Meaning:
 - To cause a feeling or situation to begin.

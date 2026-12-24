@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Metamorphosis (n.), Metamorphose (v.)
 #### Meaning:
 - (n.) A complete change of form, such as a caterpillar becoming a butterfly.

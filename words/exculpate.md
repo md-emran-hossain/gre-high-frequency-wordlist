@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Exculpate (v.)
 #### Meaning:
 - To show that someone is not guilty; to clear from blame.

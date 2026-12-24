@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Rarefied (adj.), Rarefy (v.)
 #### Meaning:
 - (adj.) Thin, with less air, like high on a mountain.

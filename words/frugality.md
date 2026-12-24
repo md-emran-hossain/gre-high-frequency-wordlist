@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Frugality (n.), Frugal (adj.)
 #### Meaning:
 - (n.) Careful use of money; spending little and wasting nothing.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Effrontery (n.)
 #### Meaning:
 - Rude boldness with no shame or respect.

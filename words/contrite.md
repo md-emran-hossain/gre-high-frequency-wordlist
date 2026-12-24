@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Contrite (adj.), Contrition (n.)
 #### Meaning:
 - Feeling sorry for a wrong thing you did.

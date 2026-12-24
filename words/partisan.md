@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Partisan (adj.), Partisan (n.)
 #### Meaning:
 - (adj.) Strongly supporting one side, often unfairly.

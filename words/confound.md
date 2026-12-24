@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Confound (v.)
 #### Meaning:
 - To confuse or surprise someone so they cannot think clearly.

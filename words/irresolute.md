@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Irresolute (adj.)
 #### Meaning:
 - Not sure what to do; unable to decide.

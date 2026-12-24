@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Exigency (n.), Exigence (n.)
 #### Meaning:
 - An urgent situation that needs quick action.

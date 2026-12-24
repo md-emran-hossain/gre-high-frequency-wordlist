@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Disinterested (adj.)
 #### Meaning:
 - Fair, because you have nothing to gain or lose from the result.

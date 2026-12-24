@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Diffidence (n.), Diffident (adj.)
 #### Meaning:
 - Lack of confidence in oneself; shyness.

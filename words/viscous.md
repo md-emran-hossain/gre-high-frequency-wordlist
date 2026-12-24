@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Viscous (adj.), Viscosity (n.)
 #### Meaning:
 - Thick and sticky; not flowing easily.

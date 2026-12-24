@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Penury (n.)
 #### Meaning:
 - Extreme poverty; having almost no money.

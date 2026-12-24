@@ -3,7 +3,7 @@
 Project name: `gre-high-frequency-wordlist`.
 
 ## Goal
-Learn the GRE high-frequency words from a phone. Every word has its own `.md` file. The files become one PDF (Phase 1) and one static website (Phase 2).
+Learn GRE words from a phone, the high-frequency ones first. Every word has its own `.md` file. The files become one PDF (Phase 1) and one static website (Phase 2).
 
 ## Keep it dumb
 - Nothing smart. Smart things are hard to maintain.
@@ -29,6 +29,7 @@ Learn the GRE high-frequency words from a phone. Every word has its own `.md` fi
 Structure
 - The `##### Unknown words:` block (five hashes: the build finds it by heading level) is last, after the examples. It is left out when a word has no unknown words. It is never mixed into the meaning list.
 - Bullets start at the left edge. A four-space indent would show as a code block on GitHub and on the website.
+- A high-frequency word has `<!-- high-frequency -->` as its first line, above the heading. It is hidden on GitHub, the website and the PDF. No other comments are allowed.
 - Heading has every part of speech the word is used as (`n.`, `v.`, `adj.`, `adv.`).
 - One word must fit on one PDF page. Keep files short.
 - Typos are fixed, but old quoted text is left as written.
@@ -58,6 +59,7 @@ Unknown words
 ## PDF
 - One page per word, large text, wide text area, white space is fine.
 - Unknown-word numbers are small raised numbers that link to the entry on the same page. The Unknown words block uses a smaller font.
+- Two groups, each alphabetical: the high-frequency words first, then all others. A small header on every page names the group: "Hot Prospects" or "Others".
 - The page number is at the bottom middle of every page.
 - A word never takes more than one page. The build fails if it does.
 - The whole PDF is rebuilt every time. Name is always `gre-high-frequency-wordlist.pdf`.
@@ -66,19 +68,20 @@ Unknown words
 - Static HTML built from the same `.md` files.
 - No CSS library. Only the CSS rules the page uses.
 - Fixed max content width, adaptable text size.
-- Top: search bar and, at the far right, a round icon-only theme button. One click cycles system, light, dark (default system) with a slide animation. The choice is saved in local storage. Icons are our own inline SVG.
-- Search: typing opens a short list under the box, name matches first, then meaning matches, each with its first meaning. Tap or Enter jumps to the word. Esc or the gray clear icon closes it. Nothing on the page is hidden.
-- Right side: one letter per first letter (A to Z). Hover or tap a letter to list its words, then pick one. It works the same on touch devices.
+- Top: search bar and, at the far right, one round icon-only settings button (a cog). It opens a menu with a "High-frequency words only" checkbox, off by default, and a theme button that shows the current theme's icon and name ("Light mode" or "Dark mode"). The page follows the device theme, live. One click on the theme button switches between light and dark with a slide animation; the choice is not saved. Icons are our own inline SVG.
+- Search: typing opens a short list under the box, name matches first, then meaning matches, each with its first meaning. Tap or Enter jumps to the word. Esc or the gray clear icon closes it. Searching hides nothing on the page. Only words that pass the high-frequency filter are searched.
+- Right side: one letter per first letter (A to Z). Letters grow near the pointer; a click or a lifted finger jumps to the first word of that letter. On touch, the letter under the finger is shown large beside the rail.
 - Unknown-word numbers are small raised links to the entry. The Unknown words block uses a smaller font.
 - Scrollbars have no track. In the word list and search results the thumb is drawn over the content (it takes no space) and shows only while scrolling. The page keeps its normal scrollbar, which shows while scrolling or hovering.
 - Scroll spy: the letter of the word in view and the word itself are highlighted in the rail, using the hover colors.
 - No lines between words. Spacing separates them, with a large gap after each word: most elements have bottom spacing only, boxes may have padding on all sides.
 - Spacing numbers (padding, margin, gap, sizes) are steps of 4: 4, 8, 12, 16, 24, 32, 40, 64.
+- Logo: `build/assets/letter.png` is shown at the far left of the top bar in the same round frame as the cog; a tap goes back to the top. It has a transparent background and takes the text color, so it fits both themes. `build/assets/icon.png` is the browser tab and home screen icon.
 - Bottom: one short footer line with the copyright, a "free to copy" text and the repository link with an SVG icon. "Download as PDF" is fixed at the bottom left so it is always visible.
-- Small screens (900px and below): the download button sits at the bottom right, left of the rail. It slides up on load, then after about 3 seconds collapses to a round icon-only button. With reduced motion it is the round icon straight away.
+- Small screens (1100px and below, where it would cover the text): the download button sits at the bottom right, left of the rail. It slides up on load, then after about 3 seconds collapses to a round icon-only button. With reduced motion it is the round icon straight away.
 
 ## Build and publish
-- `go run ./build` makes `site/index.html` and `site/gre-high-frequency-wordlist.pdf`. It works on any machine with Go, no GitHub needed.
+- `go run ./build` makes `site/index.html`, `site/icon.png` and `site/gre-high-frequency-wordlist.pdf`. It works on any machine with Go, no GitHub needed.
 - `site/` is not committed. GitHub Actions builds it on every push to `main` and publishes it with GitHub Pages, so the PDF keeps the same name and git history does not grow.
 - If GitHub Actions is ever unavailable, build locally and publish `site/` by hand.
 

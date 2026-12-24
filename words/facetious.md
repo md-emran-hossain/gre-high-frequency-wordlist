@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Facetious (adj.)
 #### Meaning:
 - Joking at a time when the matter is serious.

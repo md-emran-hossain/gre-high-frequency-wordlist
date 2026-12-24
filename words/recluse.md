@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Recluse (n.), Reclusive (adj.)
 #### Meaning:
 - (n.) A person who lives alone and avoids others.

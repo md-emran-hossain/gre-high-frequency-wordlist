@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Condone (v.)
 #### Meaning:
 - To accept bad behavior without punishing it.

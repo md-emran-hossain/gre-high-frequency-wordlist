@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Equanimity (n.)
 #### Meaning:
 - A calm, steady mind, especially when things are hard; composure<sup>1</sup>.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Tirade (n.)
 #### Meaning:
 - A long, angry speech that criticizes someone or something.

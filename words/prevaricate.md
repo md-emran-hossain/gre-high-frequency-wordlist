@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Prevaricate (v.), Prevarication (n.)
 #### Meaning:
 - To avoid giving a clear or honest answer.

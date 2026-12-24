@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Desiccate (v.), Desiccated (adj.)
 #### Meaning:
 - To remove all the water from something; to dry out completely.

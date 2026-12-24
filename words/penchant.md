@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Penchant (n.)
 #### Meaning:
 - A strong liking or habit for something.

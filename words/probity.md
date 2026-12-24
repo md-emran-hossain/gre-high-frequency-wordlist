@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Probity (n.)
 #### Meaning:
 - Complete honesty and strong moral values.

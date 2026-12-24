@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Ostentatious (adj.), Ostentation (n.)
 #### Meaning:
 - (adj.) Showing wealth or skill in a way meant to impress others; too showy.

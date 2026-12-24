@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Eclectic (adj.), Eclectic (n.)
 #### Meaning:
 - (adj.) Using ideas, styles, or things from many different sources.

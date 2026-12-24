@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Sporadic (adj.)
 #### Meaning:
 - Happening now and then, not regularly.

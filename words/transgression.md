@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Transgression (n.), Transgress (v.)
 #### Meaning:
 - (n.) The breaking of a law, rule or moral code.

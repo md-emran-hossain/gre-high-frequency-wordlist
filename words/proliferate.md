@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Proliferate (v.), Proliferation (n.)
 #### Meaning:
 - To grow or spread quickly in number.

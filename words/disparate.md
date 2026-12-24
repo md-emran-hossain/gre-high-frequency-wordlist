@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Disparate (adj.)
 #### Meaning:
 - Very different from each other; not alike.

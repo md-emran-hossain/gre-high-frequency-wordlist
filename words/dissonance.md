@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Dissonance (n.)
 #### Meaning:
 - Sounds that clash and are unpleasant together.

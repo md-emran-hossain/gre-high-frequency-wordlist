@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Dogmatic (adj.)
 #### Meaning:
 - Stating opinions as if they are certainly true and cannot be questioned.

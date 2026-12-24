@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Fallacious (adj.)
 #### Meaning:
 - Based on a mistake in thinking; false.

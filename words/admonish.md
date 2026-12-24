@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Admonish (v.), Admonition (n.)
 #### Meaning:
 - To tell someone firmly that they did something wrong.

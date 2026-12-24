@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Lassitude (n.)
 #### Meaning:
 - A feeling of being very tired, weak, and without energy.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Divest (v.)
 #### Meaning:
 - To take away someone's power, right, or property.

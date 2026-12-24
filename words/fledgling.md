@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Fledgling (adj.), Fledgling (n.)
 #### Meaning:
 - (adj.) New and without experience; just starting.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Analogous (adj.)
 #### Meaning:
 - Similar to something else in a way that helps you compare the two.

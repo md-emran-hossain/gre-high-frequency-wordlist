@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Rescind (v.)
 #### Meaning:
 - To officially cancel a law, order or decision.

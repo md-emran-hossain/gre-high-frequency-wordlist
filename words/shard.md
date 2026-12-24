@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Shard (n.)
 #### Meaning:
 - A sharp broken piece of glass, pottery or metal.

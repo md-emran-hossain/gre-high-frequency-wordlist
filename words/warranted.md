@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Warranted (adj.), Warrant (v.), Warrant (n.)
 #### Meaning:
 - (adj.) Justified; having a good reason.

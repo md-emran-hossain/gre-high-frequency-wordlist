@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Coda (n.)
 #### Meaning:
 - (music) The final part of a piece of music.

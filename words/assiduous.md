@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Assiduous (adj.)
 #### Meaning:
 - Working hard and carefully, without stopping.

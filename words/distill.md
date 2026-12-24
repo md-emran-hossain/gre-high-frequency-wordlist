@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Distill (v.)
 #### Meaning:
 - To purify a liquid by heating it to vapor and cooling it again.

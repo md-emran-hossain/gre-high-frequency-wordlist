@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Placate (v.)
 #### Meaning:
 - To calm an angry person by giving them something or by being kind.

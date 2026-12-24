@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Vituperative (adj.), Vituperation (n.)
 #### Meaning:
 - Full of harsh, insulting words.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Delineate (v.)
 #### Meaning:
 - To describe something in clear detail.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Disparage (v.)
 #### Meaning:
 - To speak about someone or something as if it has little value.

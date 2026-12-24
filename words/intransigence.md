@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Intransigence (n.), Intransigent (adj.)
 #### Meaning:
 - (n.) Refusal to change your opinion or to agree, even when it makes sense to do so.

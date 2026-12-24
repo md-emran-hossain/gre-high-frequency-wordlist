@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Obviate (v.)
 #### Meaning:
 - To make something unnecessary by dealing with it in advance.

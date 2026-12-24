@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Connoisseur (n.)
 #### Meaning:
 - A person with great knowledge and good taste in an area, such as art, food or wine.

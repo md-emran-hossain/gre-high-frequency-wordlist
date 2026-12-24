@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Plasticity (n.)
 #### Meaning:
 - The quality of being easy to shape or mold.

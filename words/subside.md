@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Subside (v.), Subsidence (n.)
 #### Meaning:
 - To become less strong or calm down.

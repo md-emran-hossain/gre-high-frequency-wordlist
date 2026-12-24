@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Discerning (adj.), Discern (v.), Discernment (n.)
 #### Meaning:
 - (adj.) Good at judging quality; able to see small differences and choose well.

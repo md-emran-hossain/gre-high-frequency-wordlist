@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Hyperbole (n.)
 #### Meaning:
 - Saying something is much bigger, better, or worse than it is, for effect.

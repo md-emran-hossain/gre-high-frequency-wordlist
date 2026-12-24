@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Esoteric (adj.)
 #### Meaning:
 - Understood by only a small group of people with special knowledge.

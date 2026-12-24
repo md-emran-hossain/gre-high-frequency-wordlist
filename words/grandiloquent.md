@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Grandiloquent (adj.)
 #### Meaning:
 - Using big, fancy words to sound important.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Inert (adj.), Inertia (n.)
 #### Meaning:
 - (adj.) Not moving or not able to move.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Specious (adj.)
 #### Meaning:
 - Seeming right at first, but actually false or misleading.

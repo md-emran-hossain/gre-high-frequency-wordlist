@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Artless (adj.)
 #### Meaning:
 - Honest and simple, without any trick or false show.

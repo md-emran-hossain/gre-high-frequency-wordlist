@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Ingenuous (adj.)
 #### Meaning:
 - Honest, open, and trusting, often from youth or lack of experience.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Audacious (adj.), Audacity (n.)
 #### Meaning:
 - Brave and willing to take big risks.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Ephemeral (adj.), Ephemeral (n.)
 #### Meaning:
 - (adj.) Lasting a very short time.

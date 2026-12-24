@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Implode (v.), Implosion (n.)
 #### Meaning:
 - (v.) To collapse inward suddenly and with great force.

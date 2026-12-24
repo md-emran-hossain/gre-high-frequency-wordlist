@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Stigma (n.), Stigmatize (v.)
 #### Meaning:
 - (n.) A mark of shame; a bad opinion society has of a person or group.

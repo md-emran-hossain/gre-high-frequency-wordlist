@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Distend (v.)
 #### Meaning:
 - To swell or stretch because of pressure from inside.

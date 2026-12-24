@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Secrete (v.), Secretion (n.)
 #### Meaning:
 - To produce and release a liquid from a gland<sup>1</sup> or cell.

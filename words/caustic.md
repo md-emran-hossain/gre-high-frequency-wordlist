@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Caustic (adj.), Caustic (n.)
 #### Meaning:
 - (adj.) Able to burn or destroy things by chemical action.

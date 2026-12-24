@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Beneficent (adj.), Beneficence (n.)
 #### Meaning:
 - Kind and generous; doing good for others.

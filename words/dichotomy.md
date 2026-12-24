@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Dichotomy (n.)
 #### Meaning:
 - A clear division between two things that are opposite or very different.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Luminous (adj.)
 #### Meaning:
 - Giving off or reflecting light; shining, especially in the dark.

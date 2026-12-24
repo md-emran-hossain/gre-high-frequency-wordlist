@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Disseminate (v.)
 #### Meaning:
 - To spread information or ideas to many people.

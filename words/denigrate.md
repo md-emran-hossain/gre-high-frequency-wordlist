@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Denigrate (v.)
 #### Meaning:
 - To say bad things about someone or something unfairly.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Latent (adj.)
 #### Meaning:
 - Present but hidden; not yet visible or active.

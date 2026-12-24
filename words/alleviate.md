@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Alleviate (v.)
 #### Meaning:
 - To make pain, trouble or a problem less severe.

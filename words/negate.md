@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Negate (v.), Negation (n.)
 #### Meaning:
 - (v.) To cancel the effect of something; to make it useless.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Dormant (adj.)
 #### Meaning:
 - Not active for now, as if sleeping (volcano, plant, seed).

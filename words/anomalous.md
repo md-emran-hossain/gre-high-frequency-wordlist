@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Anomalous (adj.), Anomaly (n.)
 #### Meaning:
 - Different from what is normal or expected.

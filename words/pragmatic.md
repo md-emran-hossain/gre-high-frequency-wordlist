@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Pragmatic (adj.), Pragmatist (n.)
 #### Meaning:
 - (adj.) Dealing with things in a practical way, based on what works.

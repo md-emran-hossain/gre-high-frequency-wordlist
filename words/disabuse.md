@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Disabuse (v.)
 #### Meaning:
 - To free someone from a wrong belief by telling them the truth.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Enhance (v.), Enhancement (n.)
 #### Meaning:
 - (v.) To make something better, stronger, or more valuable.

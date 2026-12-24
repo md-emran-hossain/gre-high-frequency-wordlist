@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Inherent (adj.)
 #### Meaning:
 - Being a natural, permanent part of something.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Levity (n.)
 #### Meaning:
 - Joking or light behavior at a time when people should be serious.

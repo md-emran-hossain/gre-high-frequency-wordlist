@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Malingerer (n.), Malinger (v.)
 #### Meaning:
 - (n.) A person who pretends to be sick or hurt to avoid work or duty.

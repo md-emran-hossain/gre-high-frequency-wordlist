@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Equivocate (v.)
 #### Meaning:
 - To use unclear words on purpose to avoid a direct answer.

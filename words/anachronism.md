@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Anachronism (n.), Anachronistic (adj.)
 #### Meaning:
 - Something placed in the wrong time period, for example in a film or story.

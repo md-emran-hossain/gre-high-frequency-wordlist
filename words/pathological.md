@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Pathological (adj.), Pathology (n.)
 #### Meaning:
 - (medicine) Caused by or relating to disease.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Mitigate (v.)
 #### Meaning:
 - To make something bad less serious, painful, or harsh.

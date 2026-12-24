@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Dirge (n.)
 #### Meaning:
 - A slow, sad song played for a dead person, such as at a funeral.

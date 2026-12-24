@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Propitiate (v.), Propitious (adj.)
 #### Meaning:
 - To calm an angry person or god with a gift or kind act.

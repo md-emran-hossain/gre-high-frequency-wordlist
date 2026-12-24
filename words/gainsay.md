@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Gainsay (v.)
 #### Meaning:
 - To say that something is not true; to deny or oppose.

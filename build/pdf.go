@@ -21,12 +21,19 @@ const (
 	unknownLineHeight   = 5.0
 	listIndent          = 5.0
 	superscriptRise     = 1.6
+	sectionNameFontSize = 9.0
+	sectionNameTop      = 4.0
 	pageNumberFontSize  = 9.0
 	pageNumberBottom    = 7.0
 )
 
 var inlinePattern = regexp.MustCompile(`<sup>(\d+)</sup>|\*([^*]+)\*`)
 var numberedItemPattern = regexp.MustCompile(`^(\d+)\. `)
+
+type pdfSection struct {
+	name  string
+	words []Word
+}
 
 type wordPage struct {
 	pdf        *fpdf.Fpdf
@@ -36,7 +43,7 @@ type wordPage struct {
 	lineHeight float64
 }
 
-func writePDF(words []Word, path string) error {
+func writePDF(sections []pdfSection, path string) error {
 	pdf := fpdf.NewCustom(&fpdf.InitType{
 		UnitStr: "mm",
 		Size:    fpdf.SizeType{Wd: pageWidth, Ht: pageHeight},
@@ -44,6 +51,15 @@ func writePDF(words []Word, path string) error {
 	pdf.SetMargins(pageMargin, pageMargin, pageMargin)
 	pdf.SetAutoPageBreak(false, 0)
 	pdf.SetTitle("GRE High-Frequency Wordlist", false)
+	var sectionName string
+	pdf.SetHeaderFunc(func() {
+		pdf.SetY(sectionNameTop)
+		pdf.SetFont("Helvetica", "", sectionNameFontSize)
+		pdf.SetTextColor(110, 110, 110)
+		pdf.CellFormat(0, 4, sectionName, "", 0, "C", false, 0, "")
+		pdf.SetTextColor(0, 0, 0)
+		pdf.SetY(pageMargin)
+	})
 	pdf.SetFooterFunc(func() {
 		pdf.SetY(pageHeight - pageNumberBottom)
 		pdf.SetFont("Helvetica", "", pageNumberFontSize)
@@ -54,18 +70,21 @@ func writePDF(words []Word, path string) error {
 	toLatin := pdf.UnicodeTranslatorFromDescriptor("")
 
 	var overflowing []error
-	for _, word := range words {
-		pdf.AddPage()
-		page := wordPage{
-			pdf:        pdf,
-			toLatin:    toLatin,
-			linkByItem: map[int]int{},
-			fontSize:   bodyFontSize,
-			lineHeight: bodyLineHeight,
-		}
-		page.draw(word.Markdown)
-		if pdf.GetY() > pageHeight-pageMargin {
-			overflowing = append(overflowing, fmt.Errorf("%s does not fit on one page (y=%.0f)", word.Slug, pdf.GetY()))
+	for _, section := range sections {
+		sectionName = section.name
+		for _, word := range section.words {
+			pdf.AddPage()
+			page := wordPage{
+				pdf:        pdf,
+				toLatin:    toLatin,
+				linkByItem: map[int]int{},
+				fontSize:   bodyFontSize,
+				lineHeight: bodyLineHeight,
+			}
+			page.draw(word.Markdown)
+			if pdf.GetY() > pageHeight-pageMargin {
+				overflowing = append(overflowing, fmt.Errorf("%s does not fit on one page (y=%.0f)", word.Slug, pdf.GetY()))
+			}
 		}
 	}
 	if len(overflowing) > 0 {

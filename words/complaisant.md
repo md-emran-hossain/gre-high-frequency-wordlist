@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Complaisant (adj.), Complaisance (n.)
 #### Meaning:
 - Eager to please others; polite and agreeable.

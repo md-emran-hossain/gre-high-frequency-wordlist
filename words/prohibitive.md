@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Prohibitive (adj.)
 #### Meaning:
 - (Of a price or cost) so high that people cannot pay it.

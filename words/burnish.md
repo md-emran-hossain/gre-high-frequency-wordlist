@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Burnish (v./n.)
 #### Meaning:
 - To make a surface shiny by rubbing it.

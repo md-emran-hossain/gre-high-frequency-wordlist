@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Dismiss (v.)
 #### Meaning:
 - To refuse to take something seriously; to reject it.

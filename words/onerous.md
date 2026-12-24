@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Onerous (adj.)
 #### Meaning:
 - Hard to bear; heavy and tiring, as a duty or task.

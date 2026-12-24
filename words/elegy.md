@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Elegy (n.), Elegiac (adj.)
 #### Meaning:
 - (n.) A sad poem or song, especially for someone who died.

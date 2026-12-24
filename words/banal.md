@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Banal (adj.), Banality (n.)
 #### Meaning:
 - So ordinary and common that it is boring.

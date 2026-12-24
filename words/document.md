@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Document (n.), Document (v.)
 #### Meaning:
 - (n.) An official paper or file with written information.

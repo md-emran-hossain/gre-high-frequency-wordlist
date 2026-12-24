@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Misanthrope (n.), Misanthropic (adj.)
 #### Meaning:
 - (n.) A person who hates or distrusts people in general and avoids them.

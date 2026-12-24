@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Discrepancy (n.)
 #### Meaning:
 - A difference between things that should match, such as facts or numbers.

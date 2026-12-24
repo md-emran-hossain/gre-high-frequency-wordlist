@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Savor (v.), Savor (n.)
 #### Meaning:
 - (v.) To enjoy something slowly and fully, especially food or a moment.

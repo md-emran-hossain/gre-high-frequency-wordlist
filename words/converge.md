@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Converge (v.), Convergence (n.)
 #### Meaning:
 - To move toward the same point and meet.

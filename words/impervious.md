@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Impervious (adj.)
 #### Meaning:
 - Not letting water or air pass through.

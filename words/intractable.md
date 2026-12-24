@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Intractable (adj.)
 #### Meaning:
 - Hard to control or manage; stubborn.

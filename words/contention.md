@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Contention (n.)
 #### Meaning:
 - A claim or opinion that someone argues for.

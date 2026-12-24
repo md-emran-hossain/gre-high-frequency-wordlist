@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Dissemble (v.)
 #### Meaning:
 - To hide your true feelings or plans by acting differently.

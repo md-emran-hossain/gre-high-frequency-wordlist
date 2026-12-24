@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Tangential (adj.), Tangent (n.)
 #### Meaning:
 - (adj.) Only slightly connected to the main subject.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Maverick (n.), Maverick (adj.)
 #### Meaning:
 - (n.) A person who thinks and acts independently and does not follow the group.

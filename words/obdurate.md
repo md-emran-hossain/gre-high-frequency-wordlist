@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Obdurate (adj.)
 #### Meaning:
 - Stubborn and refusing to change one's mind.

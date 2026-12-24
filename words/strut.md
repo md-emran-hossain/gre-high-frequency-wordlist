@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Strut (v.), Strut (n.)
 #### Meaning:
 - (v.) To walk in a proud, stiff way to look important.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Stint (v.), Stint (n.)
 #### Meaning:
 - (v.) To give or use too little of something.

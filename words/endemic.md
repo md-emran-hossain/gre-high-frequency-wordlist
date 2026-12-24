@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Endemic (adj.), Endemic (n.)
 #### Meaning:
 - (adj.) Found regularly in one place or group of people.

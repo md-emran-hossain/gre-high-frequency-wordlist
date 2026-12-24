@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Felicitous (adj.)
 #### Meaning:
 - Very suitable and well chosen, especially words.

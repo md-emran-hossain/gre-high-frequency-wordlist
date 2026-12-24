@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Desultory (adj.)
 #### Meaning:
 - Without a plan or steady effort; done halfway, without real interest.

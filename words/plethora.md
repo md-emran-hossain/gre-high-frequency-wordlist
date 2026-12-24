@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Plethora (n.)
 #### Meaning:
 - A very large amount, more than is needed.

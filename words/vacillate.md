@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Vacillate (v.), Vacillation (n.)
 #### Meaning:
 - To keep changing your mind; to be unable to decide.

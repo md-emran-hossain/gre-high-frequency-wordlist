@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Disingenuous (adj.)
 #### Meaning:
 - Not honest or sincere; pretending to know less than you do.

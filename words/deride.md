@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Deride (v.)
 #### Meaning:
 - To laugh at someone or something in a cruel, unkind way.

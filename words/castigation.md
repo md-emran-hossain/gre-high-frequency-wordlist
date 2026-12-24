@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Castigation (n.), Castigate (v.)
 #### Meaning:
 - Severe criticism or scolding.

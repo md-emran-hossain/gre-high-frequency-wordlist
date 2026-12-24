@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Impede (v.), Impediment (n.)
 #### Meaning:
 - (v.) To slow down or block someone or something.

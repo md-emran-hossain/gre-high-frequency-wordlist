@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Recalcitrant (adj.), Recalcitrant (n.)
 #### Meaning:
 - (adj.) Stubbornly refusing to obey.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Laud (v.), Laud (n.), Laudable (adj.)
 #### Meaning:
 - (v.) To praise strongly, often in public.

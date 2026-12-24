@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Pervasive (adj.), Pervade (v.)
 #### Meaning:
 - (adj.) Spread through every part; found everywhere.

@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Gullible (adj.)
 #### Meaning:
 - Too ready to believe what others say; easy to fool.

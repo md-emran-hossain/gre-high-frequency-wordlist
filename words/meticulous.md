@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Meticulous (adj.)
 #### Meaning:
 - Very careful about small details; very exact.

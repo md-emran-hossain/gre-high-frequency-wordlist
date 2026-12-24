@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Reticent (adj.), Reticence (n.)
 #### Meaning:
 - Unwilling to say much, especially about your feelings or opinions.

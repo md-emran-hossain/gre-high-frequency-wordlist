@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Quibble (n.), Quibble (v.)
 #### Meaning:
 - (n.) A small, unimportant complaint.

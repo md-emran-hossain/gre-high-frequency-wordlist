@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Opprobrium (n.)
 #### Meaning:
 - Strong public blame and shame for bad behavior.

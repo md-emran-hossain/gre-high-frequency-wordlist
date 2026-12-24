@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Spectrum (n.)
 #### Meaning:
 - The band of colors made when white light is split, as in a rainbow.

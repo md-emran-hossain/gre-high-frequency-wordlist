@@ -1,3 +1,4 @@
+<!-- high-frequency -->
 ### Tenuous (adj.)
 #### Meaning:
 - Very weak, with little support.
