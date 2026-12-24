@@ -11,6 +11,7 @@
   --content-width: 760px;
   --rail-width: 28px;
   --control-size: 40px;
+  --top-bar-height: calc(var(--control-size) + 25px);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -90,6 +91,7 @@ html.scrolling {
 
 body {
   margin: 0;
+  padding-top: calc(var(--top-bar-height) + 32px);
   color: var(--text);
   background: var(--background);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
@@ -122,10 +124,12 @@ a:hover {
 }
 
 .top-bar {
-  position: sticky;
+  position: fixed;
   top: 0;
+  right: 0;
+  left: 0;
   z-index: 1;
-  margin-bottom: 32px;
+  height: var(--top-bar-height);
   padding: 12px 0;
   background: var(--background);
   border-bottom: 1px solid var(--border);
